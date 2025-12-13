@@ -43,7 +43,7 @@ def view_data(data):
 
 #Function for search data from the file
 def search_data(data):
-  search=input("Enter the rollno to search: ")
+  search=input("Enter the rollno, name, or department to search: ")
   found=False
   for i in data:
     if str(i["rollno"])==search or i["name"].lower()==search.lower() or i["dept"].lower()==search.lower():
