@@ -29,3 +29,5 @@ A Python-based console application to manage student records using file handling
 
 ## 💡 Author
 Created for learning Python programming and CRUD operations.
+
+Latest Update: Improved file handling using ast.literal_eval, added delete confirmation and validation.
